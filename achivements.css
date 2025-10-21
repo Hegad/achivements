@@ -1,0 +1,36 @@
+/*
+Stylesheet for elements created by Hegad's achivement script
+Use under MIT license
+*/
+#achivements-list,
+#achivement-banner-container {
+    .achivement {
+        display: grid;
+        grid-template-columns: 64px 1fr;
+        gap: 5px;
+        margin-block: 5px;
+        background-color: gray;
+        align-items: center;
+
+        &.unlocked {
+            background-color: green;
+        }
+
+        img {
+            grid-column: 1;
+            grid-row: 1/3;
+            width: 100%;
+        }
+
+        .description {
+            margin: 0;
+        }
+    }
+}
+
+/*styles the notification banner of an unlocked achivement*/
+#achivement-banner-container {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
